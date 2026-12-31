@@ -1,0 +1,8 @@
+$kind: http-request
+name: ""
+url: http://localhost:8080/produtos
+method: POST
+body:
+  type: json
+  content: ""
+order: 1000
